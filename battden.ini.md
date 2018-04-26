@@ -1,6 +1,6 @@
 battden.ini controls the way the program will denote the battery data 
 
-##States
+## States
 `true` or `100`
 
 `out0f3`
@@ -9,7 +9,7 @@ battden.ini controls the way the program will denote the battery data
 
 `outof10`
 
-##Explainations
+## Explainations
 
 true or 100 sends the percentage, unaltered
 
